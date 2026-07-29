@@ -1,0 +1,2288 @@
+{
+  "affenpinscher": {
+    "display_name": "Affenpinscher",
+    "conditions": [
+      "Dental problems",
+      "Eye problems",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "9-11 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Brown, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Affenpinscher",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "afghan_hound": {
+    "display_name": "Afghan Hound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "african_hunting_dog": {
+    "display_name": "African Wild Dog",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "airedale": {
+    "display_name": "Airedale Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "american_bulldog": {
+    "display_name": "American Bulldog",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "United States",
+      "size": "20-28 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Loyal, intelligent, good-natured, energetic",
+      "coat": "White, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:American Bulldog",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "american_pit_bull_terrier": {
+    "display_name": "American Pit Bull Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "american_staffordshire_terrier": {
+    "display_name": "American Staffordshire Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "appenzeller": {
+    "display_name": "Appenzeller Sennenhund",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "australian_terrier": {
+    "display_name": "Australian Terrier",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Australia",
+      "size": "10-11 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Australian Terrier",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "basenji": {
+    "display_name": "Basenji",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Congo",
+      "size": "16-17 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red, Black & White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Basenji",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "basset": {
+    "display_name": "Basset Hound",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "France",
+      "size": "11-15 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Gentle, good-natured, loyal, intelligent",
+      "coat": "Black, White, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Basset Hound (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "basset_hound": {
+    "display_name": "Basset Hound",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "France",
+      "size": "11-15 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Gentle, good-natured, loyal, intelligent",
+      "coat": "Black, White, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Basset Hound",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "beagle": {
+    "display_name": "Beagle",
+    "conditions": [
+      "Ear infections",
+      "Hip dysplasia",
+      "Epilepsy"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "13-15 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Curious, friendly, energetic, good-natured",
+      "coat": "White, Tan, Red, Lemon",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Beagle",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "bedlington_terrier": {
+    "display_name": "Bedlington Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "bernese_mountain_dog": {
+    "display_name": "Bernese Mountain Dog",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "black_and_tan_coonhound": {
+    "display_name": "Black And Tan Coonhound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "blenheim_spaniel": {
+    "display_name": "Blenheim Spaniel",
+    "conditions": [
+      "Dental problems",
+      "Skin allergies",
+      "Hip dysplasia"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "10-12 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "White, Blenheim",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:English Toy Spaniel (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "bloodhound": {
+    "display_name": "Bloodhound",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "22-27 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Loyal, intelligent, good-natured, energetic",
+      "coat": "Red, Black",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Bloodhound",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "bluetick": {
+    "display_name": "Bluetick Coonhound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "border_collie": {
+    "display_name": "Border Collie",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "18-22 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, White, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Border Collie",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "border_terrier": {
+    "display_name": "Border Terrier",
+    "conditions": [
+      "Dental problems",
+      "Skin allergies",
+      "Hip dysplasia"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "10-16 in tall",
+      "lifespan": "12-16 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red, Wheaten, Black",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Border Terrier",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "borzoi": {
+    "display_name": "Borzoi",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Russia",
+      "size": "26-29 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Gentle, good-natured, loyal, intelligent",
+      "coat": "White, Cream, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Borzoi",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "boston_bull": {
+    "display_name": "Boston Terrier",
+    "conditions": [
+      "Eye problems",
+      "Respiratory issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "United States",
+      "size": "15-17 in tall",
+      "lifespan": "11-13 years",
+      "temperament": "Intelligent, energetic, affectionate, good-natured",
+      "coat": "Black, White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Boston Terrier (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "bouvier_des_flandres": {
+    "display_name": "Bouvier Des Flandres",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "boxer": {
+    "display_name": "Boxer",
+    "conditions": [
+      "Hip dysplasia",
+      "Cancer",
+      "Heart conditions"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "21-25 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Loyal, energetic, intelligent, playful, protective",
+      "coat": "Fawn, Brindle",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Boxer",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "brabancon_griffon": {
+    "display_name": "Brussels Griffon",
+    "conditions": [
+      "Dental problems",
+      "Eye problems",
+      "Respiratory issues"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Belgium",
+      "size": "7-10 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, affectionate, good-natured",
+      "coat": "Black, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Brussels Griffon (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "briard": {
+    "display_name": "Briard",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "brittany_spaniel": {
+    "display_name": "Brittany Spaniel",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "bull_mastiff": {
+    "display_name": "Bull Mastiff",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "cairn": {
+    "display_name": "Cairn Terrier",
+    "conditions": [
+      "Dental problems",
+      "Eye problems",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Scotland",
+      "size": "10-12 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Wheaten, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Cairn Terrier (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "cardigan": {
+    "display_name": "Cardigan Welsh Corgi",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Wales",
+      "size": "10-12 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red, Sable, Black",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Cardigan Welsh Corgi (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "chesapeake_bay_retriever": {
+    "display_name": "Chesapeake Bay Retriever",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "United States",
+      "size": "21-26 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Brown, Tan",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Chesapeake Bay Retriever",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "chihuahua": {
+    "display_name": "Chihuahua",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Respiratory issues"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Mexico",
+      "size": "6-9 in tall",
+      "lifespan": "12-20 years",
+      "temperament": "Loyal, energetic, confident, sensitive",
+      "coat": "Black, Brown, Tan, White",
+      "eye_color": "Brown, Blue"
+    },
+    "needs_review": false,
+    "source": "csv:Chihuahua",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "chow": {
+    "display_name": "Chow Chow",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "clumber": {
+    "display_name": "Clumber Spaniel",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "cocker_spaniel": {
+    "display_name": "Cocker Spaniel",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "14-15 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Brown",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Cocker Spaniel",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "collie": {
+    "display_name": "Collie",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "curly_coated_retriever": {
+    "display_name": "Curly-Coated Retriever",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "dandie_dinmont": {
+    "display_name": "Dandie Dinmont Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "dhole": {
+    "display_name": "Dhole",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "dingo": {
+    "display_name": "Dingo",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "doberman": {
+    "display_name": "Doberman Pinscher",
+    "conditions": [
+      "Hip dysplasia",
+      "Heart conditions",
+      "Cancer"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "24-28 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Loyal, energetic, intelligent, protective",
+      "coat": "Black, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Doberman Pinscher (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "english_cocker_spaniel": {
+    "display_name": "English Cocker Spaniel",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "english_foxhound": {
+    "display_name": "English Foxhound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "english_setter": {
+    "display_name": "English Setter",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "25-27 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Liver, Blue",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:English Setter",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "english_springer": {
+    "display_name": "English Springer",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "20-24 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, White, Liver",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:English Springer Spaniel (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "entlebucher": {
+    "display_name": "Entlebucher",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "eskimo_dog": {
+    "display_name": "American Eskimo Dog",
+    "conditions": [
+      "Dental problems",
+      "Skin allergies",
+      "Hip dysplasia"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "United States",
+      "size": "15-19 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:American Eskimo Dog (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "flat_coated_retriever": {
+    "display_name": "Flat-Coated Retriever",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "22-25 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Liver",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Flat-Coated Retriever",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "french_bulldog": {
+    "display_name": "French Bulldog",
+    "conditions": [
+      "Breathing problems",
+      "Eye problems",
+      "Hip dysplasia"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "France",
+      "size": "11-12 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Affectionate, playful, good-natured",
+      "coat": "White, Black, Brindle",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:French Bulldog",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "german_shepherd": {
+    "display_name": "German Shepherd",
+    "conditions": [
+      "Hip dysplasia",
+      "Elbow dysplasia",
+      "Pancreatitis"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "22-26 in tall",
+      "lifespan": "7-10 years",
+      "temperament": "Loyal, intelligent, protective, confident, trainable",
+      "coat": "Black, Tan",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:German Shepherd",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "german_short_haired_pointer": {
+    "display_name": "German Shorthaired Pointer",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "german_shorthaired": {
+    "display_name": "German Shorthaired Pointer",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "giant_schnauzer": {
+    "display_name": "Giant Schnauzer",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "25-28 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Loyal, intelligent, good-natured, energetic",
+      "coat": "Black, Salt & Pepper",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Giant Schnauzer",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "golden_retriever": {
+    "display_name": "Golden Retriever",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Scotland",
+      "size": "21-24 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Gold",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Golden Retriever",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "gordon_setter": {
+    "display_name": "Gordon Setter",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Scotland",
+      "size": "24-27 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Tan",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Gordon Setter",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "great_dane": {
+    "display_name": "Great Dane",
+    "conditions": [
+      "Hip dysplasia",
+      "Cancer",
+      "Heart conditions"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "28-34 in tall",
+      "lifespan": "8-10 years",
+      "temperament": "Gentle, loyal, intelligent, good-natured",
+      "coat": "Black, Blue, Fawn, Harlequin",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Great Dane",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "great_pyrenees": {
+    "display_name": "Great Pyrenees",
+    "conditions": [
+      "Hip dysplasia",
+      "Cancer",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "France",
+      "size": "25-32 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Loyal, intelligent, gentle, protective",
+      "coat": "White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Great Pyrenees",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "greater_swiss_mountain_dog": {
+    "display_name": "Greater Swiss Mountain Dog",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "groenendael": {
+    "display_name": "Belgian Groenendael",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "havanese": {
+    "display_name": "Havanese",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "ibizan_hound": {
+    "display_name": "Ibizan Hound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "irish_setter": {
+    "display_name": "Irish Setter",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Ireland",
+      "size": "26-28 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Irish Setter",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "irish_terrier": {
+    "display_name": "Irish Terrier",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Ireland",
+      "size": "14-16 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Irish Terrier",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "irish_water_spaniel": {
+    "display_name": "Irish Water Spaniel",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Ireland",
+      "size": "21-24 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Brown",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Irish Water Spaniel",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "irish_wolfhound": {
+    "display_name": "Irish Wolfhound",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Ireland",
+      "size": "30-35 in tall",
+      "lifespan": "6-10 years",
+      "temperament": "Loyal, intelligent, good-natured, energetic",
+      "coat": "Grey, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Irish Wolfhound",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "italian_greyhound": {
+    "display_name": "Italian Greyhound",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Italy",
+      "size": "13-15 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red, Black",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Italian Greyhound",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "japanese_chin": {
+    "display_name": "Japanese Chin",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Japan",
+      "size": "7-11 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Japanese Chin",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "japanese_spaniel": {
+    "display_name": "Japanese Spaniel",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Japan",
+      "size": "7-11 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Japanese Chin (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "keeshond": {
+    "display_name": "Keeshond",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Netherlands",
+      "size": "17-19 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Cream",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Keeshond",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "kelpie": {
+    "display_name": "Australian Kelpie",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Australia",
+      "size": "17-20 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, good-natured, loyal",
+      "coat": "Red, Black",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Australian Kelpie (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "kerry_blue_terrier": {
+    "display_name": "Kerry Blue Terrier",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Ireland",
+      "size": "17-19 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Blue",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Kerry Blue Terrier",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "komondor": {
+    "display_name": "Komondor",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "kuvasz": {
+    "display_name": "Kuvasz",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Hungary",
+      "size": "25-29 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Loyal, intelligent, good-natured, energetic",
+      "coat": "White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Kuvasz",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "labrador_retriever": {
+    "display_name": "Labrador Retriever",
+    "conditions": [
+      "Hip dysplasia",
+      "Obesity",
+      "Ear infections"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Canada",
+      "size": "21-24 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Loyal, friendly, intelligent, energetic, good-natured",
+      "coat": "Yellow, Black, Chocolate",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Labrador Retriever",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "lakeland_terrier": {
+    "display_name": "Lakeland Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "leonberg": {
+    "display_name": "Leonberg",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "leonberger": {
+    "display_name": "Leonberger",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "lhasa": {
+    "display_name": "Lhasa Apso",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Tibet",
+      "size": "10-11 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Lhasa Apso (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "malamute": {
+    "display_name": "Alaskan Malamute",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "malinois": {
+    "display_name": "Belgian Malinois",
+    "conditions": [
+      "Hip dysplasia",
+      "Eye problems",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Belgium",
+      "size": "22-26 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, loyal, protective",
+      "coat": "Fawn, Mahogany",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Belgian Malinois (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "maltese_dog": {
+    "display_name": "Maltese",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Malta",
+      "size": "8-10 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Maltese (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "mexican_hairless": {
+    "display_name": "Xoloitzcuintli (Mexican Hairless)",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Mexico",
+      "size": "10-14 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Xoloitzcuintli (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "miniature_pinscher": {
+    "display_name": "Miniature Pinscher",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "10-12 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red, Stag Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Miniature Pinscher",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "miniature_poodle": {
+    "display_name": "Miniature Poodle",
+    "conditions": [
+      "Hip dysplasia",
+      "Epilepsy",
+      "Bladder stones"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "France",
+      "size": "10-15 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, active, affectionate, hypoallergenic",
+      "coat": "White, Black, Brown, Apricot",
+      "eye_color": "Brown, Blue"
+    },
+    "needs_review": false,
+    "source": "csv:Miniature Poodle",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "miniature_schnauzer": {
+    "display_name": "Miniature Schnauzer",
+    "conditions": [
+      "Dental problems",
+      "Pancreatitis",
+      "Diabetes"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "12-14 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Salt & Pepper, White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Miniature Schnauzer",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "newfoundland": {
+    "display_name": "Newfoundland",
+    "conditions": [
+      "Hip dysplasia",
+      "Heart conditions",
+      "Cancer"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Canada",
+      "size": "26-28 in tall",
+      "lifespan": "9-11 years",
+      "temperament": "Loyal, intelligent, gentle, good-natured",
+      "coat": "Black, Brown, Grey",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Newfoundland",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "norfolk_terrier": {
+    "display_name": "Norfolk Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "norwegian_elkhound": {
+    "display_name": "Norwegian Elkhound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "norwich_terrier": {
+    "display_name": "Norwich Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "old_english_sheepdog": {
+    "display_name": "Old English Sheepdog",
+    "conditions": [
+      "Hip dysplasia",
+      "Eye problems",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "22-26 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Gentle, intelligent, good-natured, protective",
+      "coat": "Blue, Grey",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Old English Sheepdog",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "otterhound": {
+    "display_name": "Otterhound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "papillon": {
+    "display_name": "Papillon",
+    "conditions": [
+      "Dental problems",
+      "Eye problems",
+      "Bladder stones"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "France",
+      "size": "8-11 in tall",
+      "lifespan": "14-16 years",
+      "temperament": "Intelligent, energetic, affectionate, good-natured",
+      "coat": "White, Black, Sable, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Papillon",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "pekinese": {
+    "display_name": "Pekingese",
+    "conditions": [
+      "Dental problems",
+      "Respiratory issues",
+      "Eye problems"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "China",
+      "size": "6-9 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Independent, intelligent, affectionate, good-natured",
+      "coat": "Black, White, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Pekingese (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "pembroke": {
+    "display_name": "Pembroke Welsh Corgi",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Wales",
+      "size": "10-12 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red, Sable",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Welsh Corgi (hand-matched)",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "pomeranian": {
+    "display_name": "Pomeranian",
+    "conditions": [
+      "Dental problems",
+      "Eye problems",
+      "Obesity"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "6-7 in tall",
+      "lifespan": "12-16 years",
+      "temperament": "Playful, energetic, intelligent, good-natured",
+      "coat": "Orange, Sable, Black",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Pomeranian",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "pug": {
+    "display_name": "Pug",
+    "conditions": [
+      "Dental problems",
+      "Respiratory issues",
+      "Eye problems"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "China",
+      "size": "10-14 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Fawn",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Pug",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "redbone": {
+    "display_name": "Redbone Coonhound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "rhodesian_ridgeback": {
+    "display_name": "Rhodesian Ridgeback",
+    "conditions": [
+      "Hip dysplasia",
+      "Eye problems",
+      "Cancer"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Rhodesia",
+      "size": "25-27 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Intelligent, athletic, loyal, good-natured",
+      "coat": "Light Wheaten",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Rhodesian Ridgeback",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "rottweiler": {
+    "display_name": "Rottweiler",
+    "conditions": [
+      "Hip dysplasia",
+      "Cancer",
+      "Elbow dysplasia"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "22-27 in tall",
+      "lifespan": "8-10 years",
+      "temperament": "Loyal, protective, confident, strong",
+      "coat": "Black, Tan",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Rottweiler",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "saint_bernard": {
+    "display_name": "Saint Bernard",
+    "conditions": [
+      "Hip dysplasia",
+      "Cancer",
+      "Heart conditions"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Switzerland",
+      "size": "26-30 in tall",
+      "lifespan": "8-10 years",
+      "temperament": "Loyal, intelligent, gentle, protective",
+      "coat": "Red, White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Saint Bernard",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "saluki": {
+    "display_name": "Saluki",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Middle East",
+      "size": "23-28 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, good-natured, loyal",
+      "coat": "Cream, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Saluki",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "samoyed": {
+    "display_name": "Samoyed",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Russia",
+      "size": "21-23 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Samoyed",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "schipperke": {
+    "display_name": "Schipperke",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "scotch_terrier": {
+    "display_name": "Scottish Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "scottish_deerhound": {
+    "display_name": "Scottish Deerhound",
+    "conditions": [
+      "Hip dysplasia",
+      "Heart conditions",
+      "Cancer"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Scotland",
+      "size": "28-32 in tall",
+      "lifespan": "8-10 years",
+      "temperament": "Gentle, intelligent, good-natured, independent",
+      "coat": "Blue, Grey",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Scottish Deerhound",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "scottish_terrier": {
+    "display_name": "Scottish Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "sealyham_terrier": {
+    "display_name": "Sealyham Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "shetland_sheepdog": {
+    "display_name": "Shetland Sheepdog",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Scotland",
+      "size": "13-16 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Sable, Black",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Shetland Sheepdog",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "shiba_inu": {
+    "display_name": "Shiba Inu",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "shih_tzu": {
+    "display_name": "Shih Tzu",
+    "conditions": [
+      "Dental problems",
+      "Respiratory issues",
+      "Eye problems"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "China",
+      "size": "9-10 in tall",
+      "lifespan": "10-16 years",
+      "temperament": "Affectionate, playful, confident, good-natured",
+      "coat": "Black, White, Brown",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Shih Tzu",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "siberian_husky": {
+    "display_name": "Siberian Husky",
+    "conditions": [
+      "Hip dysplasia",
+      "Eye problems",
+      "Hereditary myopathy"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Russia",
+      "size": "21-24 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Independent, energetic, intelligent, playful, strong",
+      "coat": "Black, White",
+      "eye_color": "Blue"
+    },
+    "needs_review": false,
+    "source": "csv:Siberian Husky",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "silky_terrier": {
+    "display_name": "Silky Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "soft_coated_wheaten_terrier": {
+    "display_name": "Soft Coated Wheaten Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "staffordshire_bull_terrier": {
+    "display_name": "Staffordshire Bull Terrier",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "14-16 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "White, Black, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Staffordshire Bull Terrier",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "staffordshire_bullterrier": {
+    "display_name": "Staffordshire Bull Terrier",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "14-16 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "White, Black, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Staffordshire Bull Terrier",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "standard_poodle": {
+    "display_name": "Standard Poodle",
+    "conditions": [
+      "Hip dysplasia",
+      "Epilepsy",
+      "Bladder stones"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "France",
+      "size": "15-22 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, active, affectionate, hypoallergenic",
+      "coat": "White, Black, Brown, Apricot",
+      "eye_color": "Brown, Blue"
+    },
+    "needs_review": false,
+    "source": "csv:Standard Poodle",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "standard_schnauzer": {
+    "display_name": "Standard Schnauzer",
+    "conditions": [
+      "Dental problems",
+      "Pancreatitis",
+      "Diabetes"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "18-20 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Black, Salt & Pepper",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Standard Schnauzer",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "sussex_spaniel": {
+    "display_name": "Sussex Spaniel",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "tibetan_mastiff": {
+    "display_name": "Tibetan Mastiff",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "tibetan_terrier": {
+    "display_name": "Tibetan Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "toy_poodle": {
+    "display_name": "Toy Poodle",
+    "conditions": [
+      "Hip dysplasia",
+      "Epilepsy",
+      "Bladder stones"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "France",
+      "size": "10-11 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, active, affectionate, hypoallergenic",
+      "coat": "White, Black, Brown, Apricot",
+      "eye_color": "Brown, Blue"
+    },
+    "needs_review": false,
+    "source": "csv:Toy Poodle",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "toy_terrier": {
+    "display_name": "English Toy Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "vizsla": {
+    "display_name": "Vizsla",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Hungary",
+      "size": "20-24 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Vizsla",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "walker_hound": {
+    "display_name": "Treeing Walker Coonhound",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "weimaraner": {
+    "display_name": "Weimaraner",
+    "conditions": [
+      "Hip dysplasia",
+      "Eye problems",
+      "Cancer"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Germany",
+      "size": "25-29 in tall",
+      "lifespan": "10-12 years",
+      "temperament": "Energetic, intelligent, good-natured, loyal",
+      "coat": "Silver, Grey",
+      "eye_color": "Blue, Grey"
+    },
+    "needs_review": false,
+    "source": "csv:Weimaraner",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "welsh_springer_spaniel": {
+    "display_name": "Welsh Springer Spaniel",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Wales",
+      "size": "20-25 in tall",
+      "lifespan": "12-14 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Liver, White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Welsh Springer Spaniel",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "west_highland_white_terrier": {
+    "display_name": "West Highland White Terrier",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "Scotland",
+      "size": "10-12 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "White",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:West Highland White Terrier",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "wheaten_terrier": {
+    "display_name": "Wheaten Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "whippet": {
+    "display_name": "Whippet",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "18-22 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, good-natured, loyal",
+      "coat": "White, Black, Red",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Whippet",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "wire_haired_fox_terrier": {
+    "display_name": "Wire Fox Terrier",
+    "conditions": [
+      "No breed-specific data available from the source dataset yet"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": null,
+    "needs_review": true,
+    "source": "unmatched",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "yorkshire_terrier": {
+    "display_name": "Yorkshire Terrier",
+    "conditions": [
+      "Dental problems",
+      "Eye issues",
+      "Skin allergies"
+    ],
+    "screenings": [],
+    "care": [],
+    "breed_facts": {
+      "origin": "England",
+      "size": "7-8 in tall",
+      "lifespan": "12-15 years",
+      "temperament": "Intelligent, energetic, playful, good-natured",
+      "coat": "Blue & Tan",
+      "eye_color": "Brown"
+    },
+    "needs_review": false,
+    "source": "csv:Yorkshire Terrier",
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  }
+}

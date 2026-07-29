@@ -1,0 +1,11 @@
+# Dev/test-only dependencies (not needed to serve requests).
+-r requirements.txt
+
+# Stage-2 logistic regression is trained offline with scikit-learn
+# (scripts/train_purebred_lr.py), then exported to JSON for pure-numpy inference.
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# Tests
+pytest==8.3.4
+httpx==0.28.1

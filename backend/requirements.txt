@@ -1,0 +1,15 @@
+# Runtime dependencies for the AI Breed Classifier backend.
+# TensorFlow/Keras are required to load and run the .keras CNN models server-side.
+# The Stage-2 purebred logistic regression runs in pure numpy at request time
+# (params baked to JSON by scripts/train_purebred_lr.py), so scikit-learn is a
+# dev-only dependency — see requirements-dev.txt.
+
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pillow==11.1.0
+pydantic==2.10.5
+pydantic-settings==2.7.1
+numpy==1.26.4
+tensorflow==2.18.0
+SQLAlchemy==2.0.36

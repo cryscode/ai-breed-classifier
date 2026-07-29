@@ -1,0 +1,28 @@
+{
+  "feature": "top3_sorted_confidence_desc",
+  "scaler_mean": [
+    0.8863771454586337,
+    0.07826592094682046,
+    0.01630524936273899
+  ],
+  "scaler_scale": [
+    0.16720034008562054,
+    0.11940913823959239,
+    0.037078647888366775
+  ],
+  "coef": [
+    6.945903289434729,
+    -1.166778572674065,
+    -0.7274759716272894
+  ],
+  "intercept": 14.74358306314186,
+  "threshold": 0.6,
+  "meta": {
+    "n_samples": 3841,
+    "purebred_fraction": 0.9002863837542306,
+    "train_accuracy": 0.9977213541666666,
+    "test_accuracy": 0.9908972691807543,
+    "sklearn_version": "1.6.1",
+    "note": "Proxy label = (top-1 confidence >= 0.60). Prototype heuristic from the Step5 notebook; treat purebred estimate as soft."
+  }
+}
