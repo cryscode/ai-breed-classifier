@@ -1,0 +1,35 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - SKIP_MODEL_WARMUP=0
+      - DATABASE_URL=sqlite:////app/data/pawspect.db
+    volumes:
+      - db_data:/app/data 
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s   # give TF time to load both CNNs on startup
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        # Points the frontend at the backend container by service name
+        # docker compose networking means 'backend' resolves to the backend container
+        NEXT_PUBLIC_API_BASE_URL: http://backend:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy   # wait for backend healthz before starting
+
+volumes:
+  db_data: 

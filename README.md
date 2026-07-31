@@ -191,3 +191,18 @@ Configured as Tailwind theme colors (`frontend/tailwind.config.ts`):
   rows share generic conditions/temperament and it covers only ~78 of our 132
   dog labels. The other 54 are flagged `needs_review`. This is the tradeoff for
   using a single real, sourced dataset over AI-written text.
+
+## Docker Set up
+
+# Build and start everything
+docker compose up --build
+
+# Run in background
+docker compose up --build -d
+
+# View logs
+docker compose logs -f backend
+docker compose logs -f frontend
+
+# Stop everything
+docker compose down
