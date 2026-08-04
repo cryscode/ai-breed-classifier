@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-blush text-plum font-sans;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  /* Headings default to the display face; components can still override. */
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-plum;
+    text-wrap: balance;
+  }
+
+  /* Nicer text selection in-brand. */
+  ::selection {
+    background: #f2caa7;
+    color: #3c2040;
+  }
+}
+
+@layer utilities {
+  /* Very faint paw-print texture. Palette mauve at low opacity — never busy. */
+  .bg-paw-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cg fill='%23725873' fill-opacity='0.05'%3E%3Cellipse cx='30' cy='40' rx='11' ry='8.5'/%3E%3Ccircle cx='16' cy='25' r='5'/%3E%3Ccircle cx='26' cy='18' r='5'/%3E%3Ccircle cx='37' cy='18' r='5'/%3E%3Ccircle cx='45' cy='26' r='5'/%3E%3Cg transform='translate(45 45)'%3E%3Cellipse cx='30' cy='40' rx='11' ry='8.5'/%3E%3Ccircle cx='16' cy='25' r='5'/%3E%3Ccircle cx='26' cy='18' r='5'/%3E%3Ccircle cx='37' cy='18' r='5'/%3E%3Ccircle cx='45' cy='26' r='5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    background-size: 180px 180px;
+  }
+
+  /* Confidence bar fill grows from the left. */
+  .origin-left-bar {
+    transform-origin: left center;
+  }
+}
+
+/* Respect users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
