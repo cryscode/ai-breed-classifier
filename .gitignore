@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------------------
+# Model weights & ML artifacts (large; NOT committed — see scripts/download_models.sh)
+# ---------------------------------------------------------------------------
+*.keras
+backend/models/**/*.keras
+backend/ml_artifacts/*.npy
+
+# Local runtime data (Phase 2 scans DB)
+backend/data/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Node / Next.js
+# ---------------------------------------------------------------------------
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+.turbo/
+
+# Playwright (generated artifacts; fixtures ARE committed)
+frontend/e2e/screenshots/
+frontend/e2e/test-results/
+frontend/e2e/playwright-report/
+frontend/playwright/.cache/
+
+# ---------------------------------------------------------------------------
+# Env & editor
+# ---------------------------------------------------------------------------
+.env
+.env.local
+.env*.local
+.DS_Store
+.vscode/
+.idea/
+
+# Keep the committed, tiny Stage-2 params and labels — negate the *.keras rule
+# doesn't affect JSON. purebred_lr.json and labels.json ARE committed.

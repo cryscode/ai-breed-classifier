@@ -1,0 +1,282 @@
+{
+  "abyssinian": {
+    "display_name": "Abyssinian",
+    "conditions": [
+      "Renal amyloidosis",
+      "Progressive retinal atrophy (PRA)",
+      "Pyruvate kinase deficiency",
+      "Periodontal disease"
+    ],
+    "screenings": [
+      "PK-deficiency and PRA genetic testing",
+      "Annual kidney bloodwork",
+      "Regular eye exams"
+    ],
+    "care": [
+      "Regular dental care (brushing and professional cleanings)",
+      "Provide climbing/enrichment for this active breed",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "american_bobtail": {
+    "display_name": "American Bobtail",
+    "conditions": [
+      "Hip dysplasia",
+      "Obesity",
+      "Tailbone sensitivity in some lines"
+    ],
+    "screenings": [
+      "Orthopedic/mobility checks",
+      "Weight monitoring"
+    ],
+    "care": [
+      "Maintain a healthy weight with portion control and regular exercise",
+      "Gentle handling around the short tail",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "american_shorthair": {
+    "display_name": "American Shorthair",
+    "conditions": [
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Obesity",
+      "Periodontal disease"
+    ],
+    "screenings": [
+      "Cardiac screening (echocardiogram)",
+      "Weight monitoring",
+      "Dental exams"
+    ],
+    "care": [
+      "Maintain a healthy weight with portion control and regular exercise",
+      "Regular dental care (brushing and professional cleanings)",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "bengal": {
+    "display_name": "Bengal",
+    "conditions": [
+      "Progressive retinal atrophy (PRA-b)",
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Pyruvate kinase deficiency",
+      "Patellar luxation"
+    ],
+    "screenings": [
+      "PRA-b and PK genetic testing",
+      "Echocardiogram screening",
+      "Annual eye exams"
+    ],
+    "care": [
+      "Lots of play and vertical space for this high-energy breed",
+      "Maintain a healthy weight with portion control and regular exercise",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "birman": {
+    "display_name": "Birman",
+    "conditions": [
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Polycystic kidney disease (PKD)",
+      "Congenital hypotrichosis (rare)"
+    ],
+    "screenings": [
+      "Cardiac and kidney screening",
+      "PKD genetic testing where available"
+    ],
+    "care": [
+      "Watch for coordination or breathing changes",
+      "Maintain a healthy weight with portion control and regular exercise",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "bombay": {
+    "display_name": "Bombay",
+    "conditions": [
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Brachycephalic/craniofacial issues",
+      "Excessive tearing",
+      "Obesity"
+    ],
+    "screenings": [
+      "Cardiac screening",
+      "Monitor breathing and eye health"
+    ],
+    "care": [
+      "Interactive play to prevent weight gain",
+      "Keep eyes clean",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "british_shorthair": {
+    "display_name": "British Shorthair",
+    "conditions": [
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Polycystic kidney disease (PKD)",
+      "Obesity"
+    ],
+    "screenings": [
+      "HCM echocardiogram screening after age 2",
+      "PKD genetic testing"
+    ],
+    "care": [
+      "Avoid overfeeding this laid-back breed",
+      "Maintain a healthy weight with portion control and regular exercise",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "egyptian_mau": {
+    "display_name": "Egyptian Mau",
+    "conditions": [
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Urinary tract issues",
+      "Leukodystrophy (rare)"
+    ],
+    "screenings": [
+      "Cardiac screening",
+      "Monitor urinary habits"
+    ],
+    "care": [
+      "Watch for coordination problems",
+      "Encourage hydration",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "maine_coon": {
+    "display_name": "Maine Coon",
+    "conditions": [
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Hip dysplasia",
+      "Spinal muscular atrophy (SMA)",
+      "Polycystic kidney disease"
+    ],
+    "screenings": [
+      "HCM (MYBPC3) and SMA genetic testing",
+      "Echocardiogram by age 2, then ongoing",
+      "Hip evaluation"
+    ],
+    "care": [
+      "Watch for limb weakness or exercise intolerance",
+      "Maintain a healthy weight with portion control and regular exercise",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "persian": {
+    "display_name": "Persian",
+    "conditions": [
+      "Polycystic kidney disease (PKD)",
+      "Brachycephalic airway/breathing issues",
+      "Excessive tearing and eye conditions",
+      "Dental crowding"
+    ],
+    "screenings": [
+      "PKD genetic testing",
+      "Annual kidney bloodwork",
+      "Eye and breathing checks"
+    ],
+    "care": [
+      "Daily face/eye cleaning and coat grooming",
+      "Regular dental care (brushing and professional cleanings)",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "ragdoll": {
+    "display_name": "Ragdoll",
+    "conditions": [
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Bladder/urinary stones",
+      "Obesity"
+    ],
+    "screenings": [
+      "HCM (RAGD variant) genetic testing",
+      "Annual cardiac screening",
+      "Urinary monitoring"
+    ],
+    "care": [
+      "Maintain a healthy weight with portion control and regular exercise",
+      "Encourage water intake",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "russian_blue": {
+    "display_name": "Russian Blue",
+    "conditions": [
+      "Obesity",
+      "Bladder/urinary stones",
+      "Stress-related conditions"
+    ],
+    "screenings": [
+      "Weight monitoring",
+      "Urinary health checks"
+    ],
+    "care": [
+      "Keep a consistent, low-stress routine",
+      "Maintain a healthy weight with portion control and regular exercise",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "siamese": {
+    "display_name": "Siamese",
+    "conditions": [
+      "Progressive retinal atrophy (PRA)",
+      "Amyloidosis (liver)",
+      "Asthma/respiratory issues",
+      "Dental disease"
+    ],
+    "screenings": [
+      "Annual eye exams",
+      "Liver function monitoring with age",
+      "Dental exams"
+    ],
+    "care": [
+      "Regular dental care (brushing and professional cleanings)",
+      "Minimize airway irritants (smoke, dust)",
+      "Keep up with annual wellness exams, vaccinations, and parasite prevention"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  },
+  "sphynx": {
+    "display_name": "Sphynx",
+    "conditions": [
+      "Hypertrophic cardiomyopathy (HCM)",
+      "Skin conditions and oiliness",
+      "Respiratory infections",
+      "Dental disease"
+    ],
+    "screenings": [
+      "Cardiac screening every 1-2 years",
+      "Regular skin checks"
+    ],
+    "care": [
+      "Weekly bathing/skin cleaning",
+      "Keep indoors and warm",
+      "Regular dental care (brushing and professional cleanings)"
+    ],
+    "needs_review": false,
+    "disclaimer": "This is general, educational information about breed tendencies \u2014 not veterinary advice, and not a diagnosis of your pet. Individual animals vary. Always consult a licensed veterinarian for real health concerns."
+  }
+}
