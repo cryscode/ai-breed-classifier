@@ -13,6 +13,8 @@ import { createThumbnail } from "@/lib/image";
 import { saveScan, toScanRecord } from "@/lib/history";
 import type { PredictResponse, Species } from "@/lib/types";
 
+import { saveRemoteScan } from "@/lib/api-scans";
+
 type Status = "idle" | "loading" | "done" | "error";
 
 export default function ScanPage() {
@@ -68,7 +70,9 @@ export default function ScanPage() {
       // Auto-save to device-local history (non-fatal if storage is unavailable).
       try {
         const thumb = await createThumbnail(file);
-        await saveScan(toScanRecord(response, thumb));
+        const record = toScanRecord(response, thumb);
+        await saveScan(record);              // saves to IndexedDB
+        await saveRemoteScan(record);        // saves to backend
         setSaved(true);
       } catch {
         setSaved(false);

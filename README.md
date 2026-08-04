@@ -17,8 +17,10 @@ Two independently deployable services:
 ```
 frontend/   Next.js (App Router) + TypeScript + Tailwind  → the web app (mobile-first)
 backend/    FastAPI + TensorFlow/Keras                     → model inference + APIs
-scripts/    download_models.sh                             → fetch the large model files
+            scripts/download_models.sh                     → fetch the large model files
 ```
+
+Hosting: **Vercel** (frontend) + **Hugging Face Spaces** (backend) — see [DEPLOY.md](DEPLOY.md).
 
 **Prediction pipeline** (extracted verbatim from the team's notebooks):
 
@@ -54,15 +56,15 @@ The ~92 MB `.keras` files are **not** in git.
 
 ```bash
 # Fetches backend/models/{dog,cat}/*.keras
-./scripts/download_models.sh
+./backend/scripts/download_models.sh
 
 # (optional) also fetch the npy files needed to retrain the Stage-2 LR
-./scripts/download_models.sh --with-artifacts
+./backend/scripts/download_models.sh --with-artifacts
 ```
 
-> **Hosting decision to finalize:** the script currently pulls from the team's
-> Google Drive. For production, host the weights on S3/GCS/Hugging Face Hub and
-> point the `*_ID` / URL vars in `download_models.sh` there.
+The weights are hosted on the [Hugging Face Hub](https://huggingface.co/callinJade/pawspect_models);
+override `MODEL_BASE_URL` to point at a mirror. The Stage-2 `.npy` artifacts
+aren't on the Hub and still come from the team's Google Drive.
 
 ## 2. Backend (FastAPI, port 8000)
 
@@ -191,3 +193,31 @@ Configured as Tailwind theme colors (`frontend/tailwind.config.ts`):
   rows share generic conditions/temperament and it covers only ~78 of our 132
   dog labels. The other 54 are flagged `needs_review`. This is the tradeoff for
   using a single real, sourced dataset over AI-written text.
+
+## Docker
+
+Runs both services together — frontend on `:3000`, backend on `:8000`.
+
+```bash
+# Build and start everything
+docker compose up --build
+
+# Run in background
+docker compose up --build -d
+
+# View logs
+docker compose logs -f backend
+docker compose logs -f frontend
+
+# Stop everything
+docker compose down
+```
+
+The first build installs TensorFlow and downloads 183 MB of weights, so expect
+it to take several minutes. The frontend waits on the backend's `/healthz`.
+
+## Deployment
+
+See [DEPLOY.md](DEPLOY.md) — Vercel for the frontend, Hugging Face Spaces for the
+backend (its free CPU tier has the ~2 GB of RAM the CNNs need; 512 MB free tiers
+elsewhere will OOM).
