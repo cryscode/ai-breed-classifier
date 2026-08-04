@@ -8,6 +8,9 @@ services:
     environment:
       - SKIP_MODEL_WARMUP=0
       - DATABASE_URL=sqlite:////app/data/pawspect.db
+      # The browser calls the API from http://localhost:3000, so that — not the
+      # 'frontend' service name — is the origin CORS has to allow.
+      - CORS_ALLOW_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
     volumes:
       - db_data:/app/data 
     healthcheck:
@@ -22,9 +25,12 @@ services:
       context: ./frontend
       dockerfile: Dockerfile
       args:
-        # Points the frontend at the backend container by service name
-        # docker compose networking means 'backend' resolves to the backend container
-        NEXT_PUBLIC_API_BASE_URL: http://backend:8000
+        # MUST be an address the USER'S BROWSER can resolve, not a compose
+        # service name. Every call in frontend/src/lib/api.ts runs client-side,
+        # and NEXT_PUBLIC_* is inlined into the JS bundle at build time — so
+        # 'http://backend:8000' would ship a hostname that only exists inside
+        # the compose network and fails in the browser.
+        NEXT_PUBLIC_API_BASE_URL: http://localhost:8000
     ports:
       - "3000:3000"
     depends_on:

@@ -5,3 +5,12 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 tests/
+
+# Model weights are fetched at build time by scripts/download_models.sh — don't
+# ship the local copies in the build context (183MB) only to overwrite them.
+# The tiny committed labels.json / purebred_lr.json alongside them are kept.
+models/**/*.keras
+ml_artifacts/*.npy
+
+# Local SQLite dev database; the container creates its own at /app/data.
+data/
