@@ -15,6 +15,10 @@ COPY . .
 ARG NEXT_PUBLIC_API_BASE_URL=http://localhost:8000
 ENV NEXT_PUBLIC_API_BASE_URL=$NEXT_PUBLIC_API_BASE_URL
 
+# Switches next.config.mjs to output:'standalone', which stage 2 needs for
+# .next/standalone/server.js. Vercel leaves this unset and gets its own output.
+ENV DOCKER_BUILD=1
+
 RUN npm run build
 
 # Stage 2 — Production runner
