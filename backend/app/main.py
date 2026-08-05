@@ -73,7 +73,12 @@ def create_app() -> FastAPI:
     app.include_router(health.router)
     app.include_router(scans.router)
 
+    # Exposed at two paths on purpose. Google Front End swallows the exact path
+    # /healthz on *.run.app and returns its own 404 without ever forwarding to
+    # the container, so the Cloud Run deployment needs a path Google doesn't
+    # reserve. /healthz stays for local dev and the docker-compose healthcheck.
     @app.get("/healthz", tags=["meta"])
+    @app.get("/api/healthz", tags=["meta"])
     def healthz() -> dict:
         registry = getattr(app.state, "registry", None)
         loaded = list(registry._models.keys()) if registry else []  # noqa: SLF001

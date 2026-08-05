@@ -1,0 +1,22 @@
+# Controls what `gcloud run deploy --source .` uploads to Cloud Build.
+#
+# Without this file gcloud falls back to .gitignore semantics, which does NOT
+# exclude .venv — you'd upload 1.5GB on every deploy. Keep this in sync with
+# .dockerignore.
+.git/
+.gitignore
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.env
+tests/
+
+# Weights are downloaded during the image build by scripts/download_models.sh.
+# The tiny committed labels.json / purebred_lr.json next to them are kept.
+models/**/*.keras
+ml_artifacts/*.npy
+
+# Local SQLite dev database; the container creates its own at /app/data.
+data/
