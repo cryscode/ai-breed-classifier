@@ -20,7 +20,7 @@ backend/    FastAPI + TensorFlow/Keras                     → model inference +
             scripts/download_models.sh                     → fetch the large model files
 ```
 
-Hosting: **Vercel** (frontend) + **Hugging Face Spaces** (backend) — see [DEPLOY.md](DEPLOY.md).
+Hosting: **Vercel** (frontend) + **Google Cloud Run** (backend) — see [DEPLOY.md](DEPLOY.md).
 
 **Prediction pipeline** (extracted verbatim from the team's notebooks):
 
@@ -116,7 +116,7 @@ Open <http://localhost:3000>. Routes: `/` (landing), `/scan` (upload → results
 | `POST` | `/api/predict` | multipart `image` + `species` (`dog`\|`cat`) → predictions, purebred estimate, health |
 | `GET` | `/api/health-info/{species}/{breed}` | health profile for one breed |
 | `GET` | `/api/breeds/{species}` | all class labels for a species |
-| `GET` | `/healthz` | liveness + which models are loaded |
+| `GET` | `/healthz` (also `/api/healthz`) | liveness + which models are loaded. Use `/api/healthz` on Cloud Run — Google Front End reserves `/healthz` on `*.run.app` |
 | `POST`/`GET`/`DELETE` | `/api/scans` | **Phase 2 scaffold** — cross-device history (see below) |
 
 `POST /api/predict` response:
@@ -218,6 +218,6 @@ it to take several minutes. The frontend waits on the backend's `/healthz`.
 
 ## Deployment
 
-See [DEPLOY.md](DEPLOY.md) — Vercel for the frontend, Hugging Face Spaces for the
-backend (its free CPU tier has the ~2 GB of RAM the CNNs need; 512 MB free tiers
-elsewhere will OOM).
+See [DEPLOY.md](DEPLOY.md) — Vercel for the frontend, Google Cloud Run for the
+backend (2 GB memory for the CNNs, scale-to-zero so it's free when idle; 512 MB
+free tiers elsewhere will OOM, and HF Docker Spaces now require a paid plan).

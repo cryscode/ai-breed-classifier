@@ -5,7 +5,12 @@ export const API_BASE =
 
 export const MAX_UPLOAD_BYTES = 10 * 1024 * 1024; // 10 MB — keep in sync with backend
 export const ACCEPTED_TYPES = ["image/jpeg", "image/png", "image/webp", "image/heic", "image/heif"];
-const REQUEST_TIMEOUT_MS = 30_000;
+// The backend runs on Cloud Run with scale-to-zero, so the first request after
+// an idle period pays a cold start: container boot plus ~183MB of Keras weights
+// loading into TensorFlow. That lands around 30-60s. At the old 30s budget the
+// browser aborted mid-cold-start and the user saw a timeout on their first scan.
+// Drop this back to ~30s if the service ever runs with --min-instances 1.
+const REQUEST_TIMEOUT_MS = 90_000;
 
 export class ApiError extends Error {
   status: number;
