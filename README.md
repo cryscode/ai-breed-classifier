@@ -1,13 +1,19 @@
 # Pawspect — AI Pet Breed & Health Scanner
 
-> AI4ALL Team 7B project, productized. Upload a photo of a dog or cat; Pawspect
-> predicts the breed, estimates purebred vs. mixed, and shows breed-relevant
-> health information. Mobile-first, works great on desktop, free, no ads.
+AI-powered web app that predicts a dog or cat’s breed from an uploaded image, estimates purebred vs. mixed, and provides breed-specific health insights. Built as an AI4ALL Team 7B project and extended into a full-stack ML application.
 
 **⚠️ Not veterinary advice.** All health content is general and educational.
 Breed predictions are AI estimates and can be wrong (especially for mixed breeds
 and look-alike breeds). Always consult a licensed veterinarian.
 
+---
+## Features
+
+- Upload a pet image (dog or cat)
+- Top-3 breed predictions with confidence scores
+- Purebred vs. mixed estimate
+- Breed-specific health insights
+- Scan history stored directly in the app (no account required)
 ---
 
 ## Architecture
@@ -15,33 +21,56 @@ and look-alike breeds). Always consult a licensed veterinarian.
 Two independently deployable services:
 
 ```
-frontend/   Next.js (App Router) + TypeScript + Tailwind  → the web app (mobile-first)
-backend/    FastAPI + TensorFlow/Keras                     → model inference + APIs
-            scripts/download_models.sh                     → fetch the large model files
+frontend/   Next.js + TypeScript + Tailwind (UI)
+backend/    FastAPI + TensorFlow/Keras (ML inference + APIs)
+
 ```
 
 Hosting: **Vercel** (frontend) + **Google Cloud Run** (backend) — see [DEPLOY.md](DEPLOY.md).
 
-**Prediction pipeline** (extracted verbatim from the team's notebooks):
+**Prediction pipeline**
 
-1. **CNN** — two `EfficientNetV2S` transfer-learning models (input 224×224, raw
-   `[0,255]` pixels through `efficientnet_v2.preprocess_input`). Dog model: **132
-   breeds**; cat model: **14 breeds**. Returns a softmax over breeds; we surface
-   the **top 3**.
-2. **Stage-2 logistic regression** — estimates **purebred vs. mixed** from the
-   top-3 confidence scores (`backend/scripts/train_purebred_lr.py`; served in
-   pure numpy from committed JSON params).
-3. **Health lookup** — static `health_data/*.json` keyed by the exact model
-   labels, returned for the predicted breed(s). Dog data is merged from
-   `data/sources/dog_breeds.csv` (conditions + breed facts); unmatched dogs are
-   flagged `needs_review`. Cat data is curated. The three wild-canid classes
-   (dhole, dingo, African wild dog) get a "not a domestic breed" notice in the
-   UI instead of a health card.
+1. **CNN Models (EfficientNetV2S)**
+   - Dog: 132 breeds
+   - Cat: 14 breeds
+   - Outputs top-3 predictions
+2. **Logistic Regression**
+   - Uses top-3 confidence scores
+   - Predicts purebred vs. mixed 
+3. **Health lookup**
+   - Maps predictions to curated breed health data
 
-There is **no "is this even a dog/cat" gate**, so the app (a) asks the user to
-pick the species and (b) flags low-confidence results (top-1 < 0.50) with a
-"results may be uncertain" message instead of pretending to be sure.
+Low-confidence predictions are flagged to avoid misleading certainty.
 
+---
+## Project Structure
+```
+pawspect/ 
+├── frontend/                      # Next.js web app 
+│   ├── src/app/                   # Pages (landing, scan, history) 
+│   ├── src/components/            # UI components 
+│   ├── src/lib/                   # API, utilities, local storage (history) 
+│   └── e2e/                       # End-to-end tests (Playwright) 
+│ 
+├── backend/                       # FastAPI + ML system 
+│   ├── app/ 
+│   │   ├── routers/               # API routes (predict, health, scans) 
+│   │   ├── inference.py           # Model inference pipeline 
+│   │   ├── purebred.py            # Logistic regression logic 
+│   │   ├── model_registry.py      # Model loading 
+│   │   └── main.py                # App entry point 
+│   │ 
+│   ├── models/                    # Model configs + parameters 
+│   ├── health_data/               # Breed health JSON data 
+│   ├── scripts/                   # Training + data scripts 
+│   └── tests/                     # Backend tests 
+│ 
+├── data/sources/                  # Raw dataset (dog_breeds.csv) 
+├── notebooks/                     # Model experimentation (Colab) 
+├── docker-compose.yml             # Full system container setup 
+├── DEPLOY.md                      # Deployment guide 
+└── README.md
+```
 ---
 
 ## Prerequisites
@@ -50,62 +79,55 @@ pick the species and (b) flags low-confidence results (top-1 < 0.50) with a
 - **Node.js 20+**
 - ~2 GB free RAM for the two CNNs
 
-## 1. Get the model files
-
-The ~92 MB `.keras` files are **not** in git.
-
+## 1. Download Models
 ```bash
-# Fetches backend/models/{dog,cat}/*.keras
 ./backend/scripts/download_models.sh
 
-# (optional) also fetch the npy files needed to retrain the Stage-2 LR
+# Optional: required only for retraining models
 ./backend/scripts/download_models.sh --with-artifacts
 ```
 
-The weights are hosted on the [Hugging Face Hub](https://huggingface.co/callinJade/pawspect_models);
-override `MODEL_BASE_URL` to point at a mirror. The Stage-2 `.npy` artifacts
-aren't on the Hub and still come from the team's Google Drive.
-
-## 2. Backend (FastAPI, port 8000)
+## 2. Run Backend
 
 ```bash
 cd backend
 python3.12 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt          # or requirements-dev.txt for tests
-
-# The Stage-2 params (models/*/purebred_lr.json) and health_data/*.json are
-# committed. To regenerate them:
-#   pip install -r requirements-dev.txt
-#   python -m scripts.train_purebred_lr      # needs the --with-artifacts npy files
-#   python -m scripts.build_health_data      # dogs from data/sources/dog_breeds.csv
-
+pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
-```
+```      
 
-Startup loads both CNNs (a few seconds). Set `SKIP_MODEL_WARMUP=1` to defer that
-to the first request during fast iteration.
+### Optional: Model & Training Details
 
-Quick check:
+- Model weights are hosted on Hugging Face: https://huggingface.co/callinJade/pawspect_models  
+- You can override `MODEL_BASE_URL` to use a different mirror  
+
+To retrain the purebred classification model:
 
 ```bash
-curl localhost:8000/healthz
-curl -X POST localhost:8000/api/predict -F species=dog -F image=@/path/to/dog.jpg
-```
+pip install -r requirements-dev.txt
+python -m scripts.train_purebred_lr
+python -m scripts.build_health_data
 
-Interactive API docs: <http://localhost:8000/docs>
+```
 
 ## 3. Frontend (Next.js, port 3000)
 
 ```bash
 cd frontend
 npm install
-cp .env.local.example .env.local     # NEXT_PUBLIC_API_BASE_URL=http://localhost:8000
 npm run dev
 ```
 
-Open <http://localhost:3000>. Routes: `/` (landing), `/scan` (upload → results),
-`/history` (device-local saved scans).
+Open: <http://localhost:3000>
+
+---
+## Usage
+1. Go to `/scan`
+2. Upload a pet image
+3. View predictions + health insights
+4. Save results
+5. Access previous scans in `/history`
 
 ---
 
@@ -116,7 +138,7 @@ Open <http://localhost:3000>. Routes: `/` (landing), `/scan` (upload → results
 | `POST` | `/api/predict` | multipart `image` + `species` (`dog`\|`cat`) → predictions, purebred estimate, health |
 | `GET` | `/api/health-info/{species}/{breed}` | health profile for one breed |
 | `GET` | `/api/breeds/{species}` | all class labels for a species |
-| `GET` | `/healthz` (also `/api/healthz`) | liveness + which models are loaded. Use `/api/healthz` on Cloud Run — Google Front End reserves `/healthz` on `*.run.app` |
+| `GET` | `/healthz` (also `/api/healthz`) | liveness + which models are loaded. `/api/healthz` → service status |
 | `POST`/`GET`/`DELETE` | `/api/scans` | **Phase 2 scaffold** — cross-device history (see below) |
 
 `POST /api/predict` response:
@@ -132,92 +154,63 @@ Open <http://localhost:3000>. Routes: `/` (landing), `/scan` (upload → results
   "disclaimer": "..."
 }
 ```
-
 ---
+## Results
+- Strong top-1 and top-3 accuracy across most breeds
+- Training shows increasing accuracy and decreasing loss (real feature learning)
+- Model focuses on meaningful features (not background)
+   Performs well across most supported breeds (132 dog, 14 cat classes)
 
-## History (two phases)
+Limitations:
 
-- **Phase 1 (built):** anonymous, **device-local** history in **IndexedDB**
-  (`frontend/src/lib/history.ts`). Stores a thumbnail, full predictions,
-  purebred estimate, and timestamp per scan. Browsable at `/history`. No login.
-- **Phase 2 (scaffolded, not wired up):** the backend `scans` table + `/api/scans`
-  endpoints already exist, keyed by a **nullable `user_id`** (anonymous today).
-  When accounts arrive (magic link / OAuth), stamp `user_id` on create and filter
-  reads by it — no schema rewrite. The IndexedDB record shape mirrors the table
-  so syncing is a field-by-field mapping.
+- Confuses visually similar breeds
+- Biased toward common, well-lit datasets
+- Sensitive to image quality
+- No detection for non-pet images
 
 ---
 
 ## Testing
 
 ```bash
-# Backend (CNN is mocked — no TensorFlow or model files needed)
-cd backend && pip install -r requirements-dev.txt && pytest
+# Backend
+cd backend && pytest
 
-# Frontend unit/component tests (Vitest)
+# Frontend
 cd frontend && npm test
 
-# Frontend end-to-end (Playwright): full scan flow with real uploaded images
-# and screenshots. /api/predict is intercepted so every results path (confident,
-# low-confidence, wild-canid) is deterministic; screenshots land in e2e/screenshots/.
-cd frontend && npx playwright install chromium && npm run test:e2e
+# E2E
+npm run test:e2e
 ```
 
 ---
 
-## Brand palette
+## Deployment
+- Frontend: Vercel
+- Backend: Google Cloud Run (2GB memory recommended)
 
-Configured as Tailwind theme colors (`frontend/tailwind.config.ts`):
+See `DEPLOY.md` for full instructions.
 
-| Token | Hex | Use |
-|---|---|---|
-| `blush` | `#F2E4E8` | page background |
-| `mauve` | `#725873` | secondary text / borders |
-| `plum` | `#3C2040` | primary brand (headers, primary buttons, nav) |
-| `lavender-gray` | `#AAABBF` | muted text / dividers |
-| `peach` | `#F2CAA7` | accents, confidence bars, badges |
+---
+
+## Docker
+
+Run the full system (frontend + backend) with Docker:
+
+```bash
+docker compose up --build
+
+```
+- Frontend: http://localhost:3000
+- Backend: http://localhost:8000
+
+Note: Initial build may take a few minutes due to model downloads.
 
 ---
 
 ## Known limitations
 
-- No dog/cat gate — off-topic images rely on the low-confidence threshold.
-- The models confuse look-alike breeds (American vs. British Shorthair; terriers;
-  large fluffy dogs), so we always show top-3 and are explicit about confidence.
-- The purebred/mixed estimate is a prototype heuristic (trained on a
-  top-1-confidence proxy label), not a genetic test.
-- The three wild-canid classes (dhole, dingo, African wild dog) aren't domestic
-  breeds; when one is the top prediction the UI shows a "not a domestic breed"
-  notice instead of a health card.
-- Dog health data comes from `data/sources/dog_breeds.csv`, which is uneven: many
-  rows share generic conditions/temperament and it covers only ~78 of our 132
-  dog labels. The other 54 are flagged `needs_review`. This is the tradeoff for
-  using a single real, sourced dataset over AI-written text.
-
-## Docker
-
-Runs both services together — frontend on `:3000`, backend on `:8000`.
-
-```bash
-# Build and start everything
-docker compose up --build
-
-# Run in background
-docker compose up --build -d
-
-# View logs
-docker compose logs -f backend
-docker compose logs -f frontend
-
-# Stop everything
-docker compose down
-```
-
-The first build installs TensorFlow and downloads 183 MB of weights, so expect
-it to take several minutes. The frontend waits on the backend's `/healthz`.
-
-## Deployment
-
-See [DEPLOY.md](DEPLOY.md) — Vercel for the frontend, Google Cloud Run for the
-backend (2 GB memory for the CNNs, scale-to-zero so it's free when idle; 512 MB
-free tiers elsewhere will OOM, and HF Docker Spaces now require a paid plan).
+- No dog/cat validation step
+- Mixed-breed detection is heuristic (not genetic)
+- Limited breed coverage
+- Some health data incomplete or flagged for review
